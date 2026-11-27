@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Polzin;Thomas;;;
+FN:Thomas Polzin
+TITLE:Rechtsanwalt
+ORG:Rechtsanwalt Thomas Polzin
+ADR;TYPE=WORK:;;Gräfstraße 113;München;;81241;Deutschland
+TEL;TYPE=WORK,VOICE:+49 89 83929296
+TEL;TYPE=WORK,FAX:+49 89 83929298
+EMAIL;TYPE=INTERNET:ra.polzin@t-online.de
+END:VCARD
