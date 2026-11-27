@@ -39,30 +39,42 @@
     </div>
   </header>
   <main id="inhalt">
-    <section class="einstieg">
-      <div class="wrap einstieg__raster">
-        <p class="einstieg__ort">Rechtsanwalt in München-Pasing, selbstständig seit 1990</p>
+    <section class="hero">
+      <div class="wrap hero__kopf">
+        <p class="hero__ort">Rechtsanwalt in München-Pasing, selbstständig seit 1990</p>
         <h1><span class="sr">Thomas Polzin: </span>Risiken und Chancen sollte man kennen, bevor man handelt.</h1>
-        <div class="einstieg__text">
-          <p class="einstieg__lead">Ich berate und vertrete Mandanten vor allem im Mietrecht, außerdem im Erbrecht, Familienrecht und in weiteren Gebieten. Ziel ist zuerst eine Lösung ohne Gericht.</p>
-          <p class="einstieg__ruf">Termine nach telefonischer Vereinbarung<br><a href="tel:+498983929296">089 8392 9296</a></p>
+      </div>
+      <figure class="hero__band">
+        <img src="assets/img/pasing-rathaus-band.jpg" width="1920" height="860" alt="Fassade des Pasinger Rathauses mit der Inschrift Oportet ut scandala eveniant" fetchpriority="high">
+        <figcaption class="wrap">Pasinger Rathaus, Westgiebel. Foto: Stefano Giurati, <a href="https://commons.wikimedia.org/wiki/File:Pasing,_Rathaus,_Westseite,_2.jpeg" rel="noopener">Wikimedia Commons</a>, CC0</figcaption>
+      </figure>
+      <div class="wrap">
+        <div class="hero__brief">
+          <p class="hero__lead">Ich berate und vertrete Mieter und Vermieter, Erben und Ehegatten. Zuerst suche ich eine Lösung ohne Gericht, denn ein Prozess ist wegen der Kosten und des Zeitverlusts das letzte Mittel.</p>
+          <div class="hero__aktionen">
+            <a class="knopf" href="tel:+498983929296"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M6.6 3.5h2.8l1.4 4.3-2 1.5a12 12 0 0 0 5.9 5.9l1.5-2 4.3 1.4v2.8a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg><span>Termin vereinbaren</span></a>
+            <a class="knopf knopf--linie" href="#gebiete">Rechtsgebiete</a>
+          </div>
+          <dl class="hero__kontakt">
+            <div><dt>Telefon</dt><dd><a class="hero__tel" href="tel:+498983929296">089 8392 9296</a></dd></div>
+            <div><dt>E-Mail</dt><dd><a href="mailto:ra.polzin@t-online.de">ra.polzin@t-online.de</a></dd></div>
+            <div><dt>Kanzlei</dt><dd>Gräfstraße 113, 81241 München</dd></div>
+          </dl>
         </div>
-        <nav class="inhalt" aria-label="Rechtsgebiete">
-          <p class="inhalt__titel">Rechtsgebiete</p>
-          <ol>
-            <li><a href="mietrecht.html"><span>Mietrecht</span><i aria-hidden="true"></i><small>7 Themen</small></a></li>
-            <li><a href="erbrecht.html"><span>Erbrecht</span><i aria-hidden="true"></i><small>3 Themen</small></a></li>
-            <li><a href="familienrecht.html"><span>Familienrecht</span><i aria-hidden="true"></i><small>1 Thema</small></a></li>
-            <li><a href="weitere-rechtsgebiete.html"><span>Weitere Gebiete</span><i aria-hidden="true"></i><small>3 Themen</small></a></li>
-          </ol>
-        </nav>
       </div>
     </section>
 
-    <figure class="ortsbild foto-ton">
-      <img src="assets/img/pasing-marienplatz.jpg" width="1600" height="1066" alt="Der Pasinger Marienplatz mit Mariensäule an einem sonnigen Wintertag" fetchpriority="high">
-      <figcaption class="wrap"><span>Pasinger Marienplatz. Die Kanzlei liegt im selben Stadtteil, an der Gräfstraße.</span> <small>Foto: Carl Drechsel, <a href="https://commons.wikimedia.org/wiki/File:Pasinger_Marienplatz.JPG" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" rel="license noopener">CC BY-SA 4.0</a>, getönt</small></figcaption>
-    </figure>
+    <section class="gebiete-band" id="gebiete" aria-labelledby="gb-titel">
+      <div class="wrap">
+        <h2 id="gb-titel">Rechtsgebiete</h2>
+        <ol class="gebiete-band__liste">
+          <li><a href="mietrecht.html"><span class="gb__name">Mietrecht</span><span class="gb__text">Schwerpunkt der Kanzlei. Für Mieter und Vermieter, vom Mietvertrag bis zur Räumungsklage.</span><span class="gb__zahl">7 Themen</span></a></li>
+          <li><a href="erbrecht.html"><span class="gb__name">Erbrecht</span><span class="gb__text">Testament, Pflichtteil und Erbauseinandersetzung.</span><span class="gb__zahl">3 Themen</span></a></li>
+          <li><a href="familienrecht.html"><span class="gb__name">Familienrecht</span><span class="gb__text">Zugewinnausgleich bei Trennung und Scheidung.</span><span class="gb__zahl">1 Thema</span></a></li>
+          <li><a href="weitere-rechtsgebiete.html"><span class="gb__name">Weitere Gebiete</span><span class="gb__text">Wohnungseigentumsrecht, Schadensersatzrecht, Schmerzensgeldrecht, Verkehrsrecht.</span><span class="gb__zahl">4 Themen</span></a></li>
+        </ol>
+      </div>
+    </section>
 
     <section class="lage" aria-label="Kanzlei und Erreichbarkeit">
       <div class="wrap lage__raster">
@@ -139,8 +151,8 @@
           <li><a href="erbrecht.html"><span class="gebiete__name">Erbrecht</span><span class="gebiete__text">Testament, Pflichtteil, Erbengemeinschaft und Nachlassverteilung, Testamentsvollstreckung</span></a></li>
           <li><a href="familienrecht.html"><span class="gebiete__name">Familienrecht</span><span class="gebiete__text">Trennung und Scheidung, Zugewinnausgleich, Versorgungsausgleich, Elternunterhalt</span></a></li>
           <li><a href="wohnungseigentumsrecht.html"><span class="gebiete__name">Wohnungseigentumsrecht</span></a></li>
-          <li><a href="schadensersatz-schmerzensgeld.html"><span class="gebiete__name">Schadensersatzrecht</span></a></li>
-          <li><a href="schadensersatz-schmerzensgeld.html"><span class="gebiete__name">Schmerzensgeldrecht</span></a></li>
+          <li><a href="schadensersatzrecht.html"><span class="gebiete__name">Schadensersatzrecht</span></a></li>
+          <li><a href="schmerzensgeldrecht.html"><span class="gebiete__name">Schmerzensgeldrecht</span></a></li>
           <li><a href="verkehrsrecht.html"><span class="gebiete__name">Verkehrsrecht</span></a></li>
         </ul>
       </div>
@@ -174,7 +186,7 @@
     </section>
   </main>
   <footer class="fuss">
-    <nav class="register wrap" aria-label="Alle Themen"><div><p class="register__titel"><a href="mietrecht.html">Mietrecht</a></p><ul><li><a href="mietvertrag.html">Mietvertrag</a></li><li><a href="mietrueckstand-raeumungsklage.html">Mietrückstand und Räumung</a></li><li><a href="untervermietung.html">Untervermietung</a></li><li><a href="kuendigung-mietverhaeltnis.html">Kündigung</a></li><li><a href="eigenbedarf.html">Eigenbedarf</a></li><li><a href="schoenheitsreparaturen.html">Schönheitsreparaturen</a></li><li><a href="gewerbliches-mietrecht.html">Gewerbliches Mietrecht</a></li></ul></div><div><p class="register__titel"><a href="erbrecht.html">Erbrecht</a></p><ul><li><a href="testament.html">Testament</a></li><li><a href="pflichtteil.html">Pflichtteil</a></li><li><a href="erbauseinandersetzung.html">Erbauseinandersetzung</a></li></ul></div><div><p class="register__titel"><a href="familienrecht.html">Familienrecht</a></p><ul><li><a href="zugewinnausgleich.html">Zugewinnausgleich</a></li></ul></div><div><p class="register__titel"><a href="weitere-rechtsgebiete.html">Weitere Rechtsgebiete</a></p><ul><li><a href="wohnungseigentumsrecht.html">Wohnungseigentumsrecht</a></li><li><a href="schadensersatz-schmerzensgeld.html">Schadensersatz und Schmerzensgeld</a></li><li><a href="verkehrsrecht.html">Verkehrsrecht</a></li></ul></div></nav>
+    <nav class="register wrap" aria-label="Alle Themen"><div><p class="register__titel"><a href="mietrecht.html">Mietrecht</a></p><ul><li><a href="mietvertrag.html">Mietvertrag</a></li><li><a href="mietrueckstand-raeumungsklage.html">Mietrückstand und Räumung</a></li><li><a href="untervermietung.html">Untervermietung</a></li><li><a href="kuendigung-mietverhaeltnis.html">Kündigung</a></li><li><a href="eigenbedarf.html">Eigenbedarf</a></li><li><a href="schoenheitsreparaturen.html">Schönheitsreparaturen</a></li><li><a href="gewerbliches-mietrecht.html">Gewerbliches Mietrecht</a></li></ul></div><div><p class="register__titel"><a href="erbrecht.html">Erbrecht</a></p><ul><li><a href="testament.html">Testament</a></li><li><a href="pflichtteil.html">Pflichtteil</a></li><li><a href="erbauseinandersetzung.html">Erbauseinandersetzung</a></li></ul></div><div><p class="register__titel"><a href="familienrecht.html">Familienrecht</a></p><ul><li><a href="zugewinnausgleich.html">Zugewinnausgleich</a></li></ul></div><div><p class="register__titel"><a href="weitere-rechtsgebiete.html">Weitere Rechtsgebiete</a></p><ul><li><a href="wohnungseigentumsrecht.html">Wohnungseigentumsrecht</a></li><li><a href="schadensersatzrecht.html">Schadensersatzrecht</a></li><li><a href="schmerzensgeldrecht.html">Schmerzensgeldrecht</a></li><li><a href="verkehrsrecht.html">Verkehrsrecht</a></li></ul></div></nav>
     <div class="wrap fuss__raster">
       <div>
         <p class="fuss__name">Rechtsanwalt Thomas Polzin</p>

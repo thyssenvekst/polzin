@@ -9,12 +9,15 @@ Seiten werden erzeugt mit `python3 -I _werkzeuge/build.py`. Texte der Fachseiten
 - Schriften: EB Garamond + Schibsted Grotesk (SIL OFL, selbst gehostet als Data-URI).
 - Abgrenzung: Till Reichert (Newsreader, Schilderblau, Straßenschild) und Steffen Welz (Tintenblau, Creme, Bordeaux) – deshalb in Version 2 von Newsreader/Tintenblau auf EB Garamond/Aubergine umgestellt. Auch Kiehm, Nehls, Frenzel-Goetzl-Wild beachtet.
 - Startseite (Überarbeitung 27.11.2026): kein zweigeteilter Hero mehr, sondern Leitsatz über volle Breite, darunter Telefon als großer Link und die Rechtsgebiete als Inhaltsverzeichnis mit Punktführern; Lageplan in eigenem Band. Keine Kastenbuttons: Telefon im Kopf als unterstrichener Link (Messing), Menü-Knopf abgerundet.
-- Fotos (27.11.2026): Pasing statt Stockfotos, von Wikimedia Commons, in Aubergine-Duoton getönt (CSS): Pasinger Marienplatz (Carl Drechsel, CC BY-SA 4.0) als breites Ortsbild auf der Startseite, Würm (High Contrast, CC BY 3.0 DE) auf Kontakt (nur ab Tablet), Postkarte Pasing um 1910 (gemeinfrei) als schräg liegende Postkarte auf Zur Person. Bildnachweise unter jedem Bild und im Impressum. Kein Bild zeigt die Kanzlei, und das wird auch nirgends behauptet.
+- Fotos (Version 3, 27.11.2026): Startseite mit hohem Bild des Pasinger Rathauses (Westgiebel mit Inschrift „Oportet ut scandala eveniant“, Stefano Giurati, CC0), das in das dunkle Rechtsgebiete-Band hineinragt; Zur Person mit Rathausfassade im Baumschatten (GFreihalter, CC BY-SA 3.0); Kontakt mit der Würm (High Contrast, CC BY 3.0 DE, getönt). Alle von Wikimedia Commons, Nachweise am Bild und im Impressum. Kein Bild zeigt die Kanzlei.
+- Startseite Version 4 (28.11.2026): kein Text-links/Bild-rechts mehr. Leitsatz oben über die Breite, darunter Fassadenband des Rathauses mit der Inschrift über die volle Bildschirmbreite, ein Textfeld (Beratungsansatz, Schaltflächen, Kontakt) überlappt das Band unten links. Schaltflächen kleiner und leicht gerundet; keine kursiven Ziffern mehr.
+- (überholt) Startseite Version 3: Einstieg mit Leitsatz, ausgefüllter Schaltfläche „Termin vereinbaren“ (Telefon-Link), Kontaktzeile (Telefon, E-Mail, Kanzlei) und Bild; darunter Rechtsgebiete als große Zeilen auf Aubergine mit Messing-Linie beim Überfahren.
+- Fach- und Übersichtsseiten (Version 3): dunkles Kopfband in Aubergine mit Messing-Schaltfläche „Termin vereinbaren“ und Telefonnummer; Fachseiten rechts mit Inhaltsverzeichnis „Auf dieser Seite“ (mit Randnummern), Übersichten mit Themenliste; Phasenleiste im Mietrecht als Pfeilfolge; Seitenleisten-Kontakt dunkel.
 - Weitere Gestaltungselemente: Randnummern („Rn. 1, 2 …“) wie in einem Gesetzeskommentar an jedem Abschnitt der Fachseiten (verlinkbar), ein Lesezeichen-Bändchen in Messing am aktiven Menüpunkt.
 - Inspiration: CMS (vollständiges Themenregister im Seitenfuß), Noerr (redaktionelle Typografie), Menold Bezler (klare Positionierung im Einstieg).
 
-## Seiten (24)
-Start, Mietrecht (+ Mietvertrag, Mietrückstand/Räumung, Untervermietung, Kündigung, Eigenbedarf, Schönheitsreparaturen, Gewerbliches Mietrecht), Erbrecht mit FAQ (+ Testament, Pflichtteil, Erbauseinandersetzung), Familienrecht (+ Zugewinnausgleich mit Rechenbeispiel), Weitere Rechtsgebiete (+ Wohnungseigentumsrecht, Schadensersatz und Schmerzensgeld, Verkehrsrecht), Zur Person mit Fortbildungschronik, Kontakt mit vCard, Impressum, Datenschutz, 404.
+## Seiten (25)
+Start, Mietrecht (+ Mietvertrag, Mietrückstand/Räumung, Untervermietung, Kündigung, Eigenbedarf, Schönheitsreparaturen, Gewerbliches Mietrecht), Erbrecht mit FAQ (+ Testament, Pflichtteil, Erbauseinandersetzung), Familienrecht (+ Zugewinnausgleich mit Rechenbeispiel), Weitere Rechtsgebiete (+ Wohnungseigentumsrecht, Schadensersatzrecht, Schmerzensgeldrecht, Verkehrsrecht), Zur Person mit Fortbildungschronik, Kontakt mit vCard, Impressum, Datenschutz, 404.
 
 ## Quellen
 Alle Inhalte von polzin-rechtsanwalt-muenchen.de (alle 21 Seiten abgerufen 26.11.2026, gesichert in `_alt/html`, Text in `_alt/inhalte.txt`). Sprachlich geglättet (neue Rechtschreibung, Tippfehler), inhaltlich nichts ergänzt. „Schmerzengeldrecht“ der alten Seite als „Schmerzensgeldrecht“ geschrieben.
@@ -29,7 +32,10 @@ Alle Inhalte von polzin-rechtsanwalt-muenchen.de (alle 21 Seiten abgerufen 26.11
 7. Studienort nicht angegeben (alte Seite: „Studium und Referendariat in München“, Referendariat sicher in München). Seit wann die Kanzlei in Pasing ist, ist unbekannt und wird nicht behauptet.
 8. Lageplan ist schematisch (als solcher beschriftet); Hausnummer-Ecke nicht festgelegt.
 
-## Prüfung (26./27.11.2026)
+## Prüfung (26.–28.11.2026)
+- 28.11.: Start 1440 und 390 px, Mietvertrag und Schmerzensgeldrecht 390 px; 25 Seiten: Links, Anker, IDs, h1 ohne Fehler; Sprung „Rechtsgebiete“ funktioniert; Konsole (Start, Mietvertrag, Schadensersatzrecht, Kontakt) ohne Fehler.
+- 27.11. (Fachseiten): Mietvertrag, Mietrecht, Zugewinnausgleich bei 1440 px; Mietvertrag, Erbrecht bei 390 px; Mietvertrag bei 820 px. Links, Anker, doppelte IDs geprüft: keine Fehler; Konsole ohne Fehler.
+- 27.11. (Version 3): Start und Zur Person bei 1440, 820 und 390 px; Links, Bildpfade, Anker geprüft: keine Fehler; Konsole ohne Fehler.
 - 27.11. (Fotos): Start, Zur Person, Kontakt, Mietvertrag bei 1440 px; Start, Zur Person, Mietvertrag bei 390 px; Kontakt bei 820 px. Links, Bildpfade, alt-Texte geprüft: keine Fehler; Konsole ohne Fehler.
 - 27.11.: Start 1440, 820 (Tablet) und 390 px; Mietrecht und Zur Person 390 px; Links/Anker/h1 aller 24 Seiten erneut ohne Fehler; Konsole (Start, Kontakt, Mietvertrag) ohne Fehler.
 - Interne Links und Anker aller 24 Seiten per Skript geprüft: keine Fehler; je eine `h1` pro Seite.
