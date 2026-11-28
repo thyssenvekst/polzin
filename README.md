@@ -3,14 +3,12 @@
 Statische Website (HTML, CSS, wenig JS). Fertiges Paket: `dist/thomas-polzin-premium-website.zip`, entpacken und `index.html` öffnen. Nicht veröffentlicht; alle Seiten tragen `noindex, nofollow` (vor Livegang entfernen).
 Seiten werden erzeugt mit `python3 -I _werkzeuge/build.py`. Texte der Fachseiten: `_werkzeuge/inhalt.py`.
 
-## Gestaltung (Version 6, 28.11.2026)
-- Referenzen gesichtet: HPW, Świecki, Pitblado, Octavus (Brodies blockiert automatische Aufrufe). Übernommen wurden Prinzipien, keine Layouts: Farbflächen, große abgerundete Fotos, überlagerte Karten, Pillen-Navigation.
-- Farben (nach Rückmeldung von Gelb/Graphit umgestellt): Salbei #C5D6C0, Sand #EFE6D6, Grau-Blau #DBE4EA, tiefes Grün #1F2E2A auf #F7F7F4.
-- Schrift: Schibsted Grotesk, Überschriften sehr kräftig (760) und eng gesetzt; Rückfall auf Systemschriften ohne Serife.
-- Formen: eingerückte Flächen mit großen Rundungen, schwebende Navigation als weiße Pille (aktiver Punkt gelb), Telefon als Graphit-Pille, Themen als Pillen, Würm-Foto in organischer Form.
-- Fotos (Pasing, Wikimedia Commons, Nachweise am Bild und im Impressum): Marienplatz (Startseite, Familienrecht), Würm (Grundsätze, Erbrecht), Rathausfassade (Mietrecht), Postkarte 1910 (Zur Person). Kein Bild zeigt die Kanzlei oder Herrn Polzin.
-- Inhalte: alle Texte unverändert übernommen, nur neu angeordnet; ergänzt sind nur Bildnachweise.
-- Technik: CSS und JavaScript in jede Seite eingebettet (Seiten sind auch in Vorschauen ohne Nebendateien gestaltet); _werkzeuge/build.py liest assets/css/site.css ein, nach CSS-Änderungen neu bauen.
+## Gestaltung (Version 7, 28.11.2026)
+- Ausgangspunkt: Referenzen HPW, Świecki, Pitblado, Octavus (Brodies blockiert automatische Aufrufe). Übernommen als Prinzip: Foto vollflächig im Einstieg mit Text in fester Fläche, Abschnitte als ganze Farbflächen statt Karten, Sätze als Gestaltungsmittel.
+- Palette und Schriftpaar über den Skill „design-taste-frontend“ für Kanzleien gezogen statt nach Geschmack gewählt: Steingrau #E8E8E3 / #DCDCD6, Fast-Schwarz #181715, Messing-Oliv #BFB21A nur als Akzent. Zilla Slab (Überschriften) und Rethink Sans (Text), beide SIL OFL, lokal eingebettet.
+- Eine Schaltflächenart, Textlinks mit Unterstreichung, keine Pillen, keine Karten-Raster, keine Bildunterschriften (Bildnachweise in einer Zeile im Fuß und im Impressum).
+- Fotos aus Pasing (Wikimedia Commons): Marienplatz (Startseite), Rathausfassade (Mietrecht), Würm (Erbrecht), Postkarte 1910 (Zur Person). Kein Bild zeigt die Kanzlei oder Herrn Polzin.
+- Inhalte unverändert, nur neu angeordnet. CSS und JavaScript in jede Seite eingebettet.
 
 ## Seiten (25)
 Start, Mietrecht (+ Mietvertrag, Mietrückstand/Räumung, Untervermietung, Kündigung, Eigenbedarf, Schönheitsreparaturen, Gewerbliches Mietrecht), Erbrecht mit FAQ (+ Testament, Pflichtteil, Erbauseinandersetzung), Familienrecht (+ Zugewinnausgleich mit Rechenbeispiel), Weitere Rechtsgebiete (+ Wohnungseigentumsrecht, Schadensersatzrecht, Schmerzensgeldrecht, Verkehrsrecht), Zur Person mit Fortbildungschronik, Kontakt mit vCard, Impressum, Datenschutz, 404.
@@ -28,6 +26,7 @@ Alle Inhalte von polzin-rechtsanwalt-muenchen.de (alle 21 Seiten abgerufen 26.11
 7. Studienort nicht angegeben (alte Seite: „Studium und Referendariat in München“, Referendariat sicher in München). Seit wann die Kanzlei in Pasing ist, ist unbekannt und wird nicht behauptet.
 
 ## Prüfung (26.–28.11.2026)
+- 28.11. (Version 7): alle 25 Seiten per Skript in Chrome geprüft (keine Browser-Standardlinks/-listen, Links/Anker/IDs/h1 fehlerfrei); Sichtprüfung Start, Mietrecht, Testament, Zur Person auf 1440 und Start, Mietrecht, Testament auf 390 px; Konsole ohne Fehler. Das vollständige Prüfverfahren des Skills (Gate) wurde aus Budgetgründen nicht ausgeführt.
 - 28.11. (Version 6): alle 25 Seiten per Skript in Chrome geprüft (keine Browser-Standardlinks oder -listen, CSS eingebettet, Links/Anker/IDs/h1/alt fehlerfrei). Sichtprüfung Start 1440 und 390 px, Mietrecht und Testament 1440 und 390 px, Zur Person, Kontakt, Erbrecht, Zugewinnausgleich 1440 px. Konsole ohne Fehler.
 - 28.11. (Version 5): alle 25 Seiten per Skript im Chrome geprüft (keine Browser-Standardlinks, keine ungestylten Listen, CSS in jeder Seite, Links/Anker/IDs/h1 fehlerfrei); Start einzeln ohne assets-Ordner geöffnet: vollständig gestaltet. Sichtprüfung Start, Mietrecht, Testament, Zur Person, Kontakt auf 1440 und 390 px, Erbrecht, Zugewinnausgleich, Weitere Rechtsgebiete, Impressum auf 1440 px. Konsole ohne Fehler.
 - 28.11.: Start 1440 und 390 px, Mietvertrag und Schmerzensgeldrecht 390 px; 25 Seiten: Links, Anker, IDs, h1 ohne Fehler; Sprung „Rechtsgebiete“ funktioniert; Konsole (Start, Mietvertrag, Schadensersatzrecht, Kontakt) ohne Fehler.
