@@ -385,6 +385,13 @@ table{border-collapse:collapse}
   .grundsaetze,.haltung,.faq,.fuss{background:none;color:#000}
 }
 .textlink{justify-self:start;width:fit-content}
+/* Barrierefreiheit: Fokus auf dunklen Flächen, Tippflächen auf dem Handy, Kontrast */
+.grundsaetze :focus-visible,.fuss :focus-visible,.faq :focus-visible,.haltung :focus-visible,.seitenleiste__kontakt :focus-visible,.umfang__ja :focus-visible,.fam__block--themen :focus-visible{outline-color:var(--akzent)}
+.fuss__notiz{color:rgba(232,232,227,.72)}
+@media (max-width:860px){
+  .fuss a,.textlink,.pfeil,.seitenleiste li a,.miet__phasen ul a,.lebenslauf__liste ul a,.pfad a,.strichliste a,.kopf-aktion p a{display:inline-block;min-height:44px;padding-block:.65rem}
+}
+.einzug .knopf{margin-bottom:1.25rem}
 </style>
   <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -521,6 +528,7 @@ table{border-collapse:collapse}
       </div>
     </section>
     <section class="einzug">
+      <p class="wrap"><a class="knopf" href="tel:+498983929296"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M6.6 3.5h2.8l1.4 4.3-2 1.5a12 12 0 0 0 5.9 5.9l1.5-2 4.3 1.4v2.8a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg><span>Termin vereinbaren</span></a></p>
       <p class="wrap">Die Kanzlei in Pasing ist gut erreichbar aus Laim, Obermenzing, Nymphenburg, Hadern, Aubing, Gräfelfing und Germering. Ich betreue Mandanten aus dem gesamten Münchner Großraum.</p>
     </section>
   </main>
@@ -543,7 +551,7 @@ table{border-collapse:collapse}
         <li><a href="datenschutz.html">Datenschutz</a></li>
       </ul>
     </div>
-    <p class="wrap fuss__notiz">Diese Website setzt keine Cookies und lädt keine Inhalte fremder Anbieter. Fotos aus Pasing: Carl Drechsel, High Contrast, GFreihalter und eine gemeinfreie Postkarte, alle über Wikimedia Commons; Lizenzen im <a href="impressum.html">Impressum</a>.</p>
+    <p class="wrap fuss__notiz">Diese Website setzt keine Cookies und lädt keine Inhalte fremder Anbieter. Fotos: Wikimedia Commons, Nachweise im <a href="impressum.html">Impressum</a>.</p>
   </footer>
   <script>// Menü für schmale Bildschirme. Ohne JavaScript ist die Navigation immer sichtbar.
 (function () {

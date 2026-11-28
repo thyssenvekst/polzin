@@ -370,3 +370,10 @@ table{border-collapse:collapse}
   .grundsaetze,.haltung,.faq,.fuss{background:none;color:#000}
 }
 .textlink{justify-self:start;width:fit-content}
+/* Barrierefreiheit: Fokus auf dunklen Flächen, Tippflächen auf dem Handy, Kontrast */
+.grundsaetze :focus-visible,.fuss :focus-visible,.faq :focus-visible,.haltung :focus-visible,.seitenleiste__kontakt :focus-visible,.umfang__ja :focus-visible,.fam__block--themen :focus-visible{outline-color:var(--akzent)}
+.fuss__notiz{color:rgba(232,232,227,.72)}
+@media (max-width:860px){
+  .fuss a,.textlink,.pfeil,.seitenleiste li a,.miet__phasen ul a,.lebenslauf__liste ul a,.pfad a,.strichliste a,.kopf-aktion p a{display:inline-block;min-height:44px;padding-block:.65rem}
+}
+.einzug .knopf{margin-bottom:1.25rem}
