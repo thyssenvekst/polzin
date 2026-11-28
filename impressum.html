@@ -6,14 +6,442 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Impressum | Rechtsanwalt Thomas Polzin</title>
   <meta name="description" content="Impressum der Website von Rechtsanwalt Thomas Polzin, München-Pasing.">
-  <meta name="theme-color" content="#33263a">
+  <meta name="theme-color" content="#1f3b33">
   <meta property="og:title" content="Impressum | Rechtsanwalt Thomas Polzin">
   <meta property="og:description" content="Impressum der Website von Rechtsanwalt Thomas Polzin, München-Pasing.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/fonts.css?v=4">
-  <link rel="stylesheet" href="assets/css/site.css?v=4">
+  <style>/* Rechtsanwalt Thomas Polzin – Gestaltung
+   Idee: ein sorgfältig gesetzter Fachtext mit Marginalien wie in einem juristischen Lehrbuch,
+   Aubergine als Fläche, Messing nur für den Standortpunkt. */
+:root{
+  --papier:#f2f3f0;
+  --papier-2:#e4e8e3;
+  --tinte:#1f3b33;
+  --tinte-2:#2d4c43;
+  --tinte-hell:#dbe5df;
+  --text:#1b2320;
+  --grau:#56605b;
+  --linie:#c8d0c9;
+  --link:#1f3b33;
+  --messing:#c49a45;
+  --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --wrap:78rem;
+  --rand:clamp(1rem,4vw,3rem);
+  --abstand:clamp(4rem,9vw,7.5rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--text);font:400 1.1rem/1.68 var(--sans);font-kerning:normal;text-rendering:optimizeLegibility}
+img,svg{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--sans);font-weight:560;line-height:1.15;letter-spacing:-.015em;margin:0;text-wrap:balance;color:var(--tinte)}
+h2{font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.01em}
+h3{font-size:1.3rem}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+ul,ol{margin:0;padding:0}
+a{color:var(--link);text-decoration-color:var(--messing);text-decoration-thickness:1.5px;text-underline-offset:.22em}
+a:visited{color:var(--link)}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:2px}
+strong{font-weight:650}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--rand)}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--tinte);color:#fff;padding:.6rem 1rem;font:600 1rem var(--sans);z-index:20}
+.skip:focus{top:1rem}
+.lead{font-size:clamp(1.15rem,1.6vw,1.3rem);line-height:1.5;max-width:40rem;color:var(--text)}
+.pfeil{font:600 1rem/1.4 var(--sans);text-decoration:none;color:var(--link);border-bottom:1px solid currentColor;padding-bottom:.1em}
+.pfeil:hover{border-bottom-width:2px}
+.strichliste{list-style:none}
+.strichliste li{position:relative;padding-left:1.4em;margin-bottom:.45em}
+.strichliste li::before{content:"";position:absolute;left:0;top:.8em;width:.75em;height:1px;background:currentColor}
+
+/* Kopf */
+.kopf{border-bottom:1px solid var(--linie);background:var(--papier);position:relative;z-index:10}
+.kopf__innen{display:flex;align-items:center;gap:2rem;min-height:5rem}
+.marke{display:flex;flex-direction:column;text-decoration:none;color:var(--tinte);margin-right:auto;line-height:1.15}
+.marke__name{font:500 1.55rem/1.1 var(--sans);letter-spacing:-.01em}
+.marke__zusatz{font:500 .82rem/1.3 var(--sans);color:var(--grau);margin-top:.15rem}
+.nav__liste{display:flex;gap:1.5rem;list-style:none}
+.nav__liste a{font:500 .97rem/1 var(--sans);color:var(--text);text-decoration:none;padding:.5rem 0;border-bottom:2px solid transparent}
+.nav__liste a:hover{border-bottom-color:var(--linie)}
+.nav__liste a[aria-current]{border-bottom-color:var(--tinte);color:var(--tinte)}
+.kopf__tel{font:600 1.02rem/1 var(--sans);color:var(--tinte);text-decoration:none;padding:.55rem 0;border-bottom:2px solid var(--messing);white-space:nowrap}
+.kopf__tel small{font:500 .8rem var(--sans);color:var(--grau);margin-right:.35rem}
+.kopf__tel:hover{border-color:var(--tinte)}
+.menu-knopf{display:none}
+@media (max-width:1100px){
+  .kopf__innen{gap:1rem}
+  .menu-knopf{display:block;font:600 .97rem var(--sans);background:none;border:1px solid var(--linie);color:var(--tinte);padding:.55rem 1.1rem;border-radius:2rem;cursor:pointer}
+  .js .nav__liste{display:none}
+  .nav__liste{position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--papier);border-bottom:1px solid var(--linie);padding:.5rem var(--rand) 1.25rem;box-shadow:0 12px 24px -16px rgba(20,40,34,.35)}
+  .js .nav--offen .nav__liste{display:flex}
+  .nav__liste a{display:block;padding:.85rem 0;font-size:1.1rem;border-bottom:1px solid var(--papier-2)}
+  .nav__liste a[aria-current]{border-bottom-color:var(--papier-2);font-weight:650}
+  .nav{order:2}
+  .kopf__tel{order:1}
+}
+@media (max-width:560px){
+  .kopf__tel{display:none}
+  .marke__name{font-size:1.35rem}
+}
+
+/* Startseite: Einstieg */
+.js .karte__punkt{animation:punkt .7s .45s cubic-bezier(.3,1.5,.5,1) both;transform-origin:161px 120px}
+.js .karte__ring{animation:ring 1.4s .7s ease-out both;transform-origin:161px 120px}
+@keyframes auf{from{opacity:0;transform:translateY(.6rem)}}
+@keyframes punkt{from{transform:scale(0)}}
+@keyframes ring{from{transform:scale(.3);opacity:0}60%{opacity:1}}
+
+/* Karte */
+.fakten{margin:1.5rem 0 0;font-family:var(--sans);font-size:1rem}
+.fakten div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.7rem 0;border-top:1px solid var(--linie)}
+.fakten dt{color:var(--grau)}
+.fakten dd{margin:0;color:var(--text)}
+.fakten a{font-weight:600}
+
+/* Grundsätze */
+.grundsaetze{padding-block:var(--abstand);background:var(--papier-2)}
+.grundsaetze__raster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:clamp(2rem,6vw,6rem)}
+.grundsaetze__kopf p{margin-top:1.25rem;color:var(--grau);max-width:28rem}
+.grundsaetze__liste{list-style:none;display:grid;gap:clamp(1.5rem,3vw,2.25rem)}
+.grundsaetze__liste li{font-size:clamp(1.2rem,1.8vw,1.45rem);font-weight:450;line-height:1.3;color:var(--tinte);padding-top:1rem;border-top:1px solid var(--tinte);max-width:30ch}
+
+/* Mietrecht-Band */
+.miet{background:var(--tinte);color:#e3ebe5;padding-block:var(--abstand)}
+.miet h2,.miet h3{color:#fff}
+.miet a{color:#fff}
+.miet__kopf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,6rem);align-items:end}
+.miet__kopf h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:560;letter-spacing:-.02em;max-width:16ch}
+.miet__phasen{list-style:none;counter-reset:phase;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem;margin-top:clamp(3rem,6vw,5rem);position:relative}
+.miet__phasen::before{content:none}
+.miet__phasen>li{position:relative;padding-top:2.4rem}
+.miet__phasen>li::before{content:"";position:absolute;top:1.1rem;left:0;width:2.5rem;height:3px;background:var(--messing)}
+.miet__phasen h3{font-size:1.45rem;margin-bottom:.6rem}
+.miet__phasen p{font-size:1.05rem;color:#c9d7ce}
+.miet__phasen ul{list-style:none;margin-top:1.1rem;display:grid;gap:.45rem}
+.miet__phasen ul a{font:500 1rem/1.35 var(--sans);text-decoration-color:rgba(255,255,255,.45)}
+.miet__mehr{margin-top:3.5rem}
+.miet .pfeil{color:#fff}
+
+/* Gebiete-Index */
+.gebiete{padding-block:var(--abstand)}
+.gebiete__liste{list-style:none;margin-top:2rem;border-top:1px solid var(--tinte)}
+.gebiete__liste a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:2rem;align-items:baseline;padding:1.35rem 0;border-bottom:1px solid var(--linie);text-decoration:none;color:var(--text)}
+.gebiete__name{font:500 clamp(1.5rem,2.6vw,2.1rem)/1.15 var(--sans);color:var(--tinte);letter-spacing:-.01em}
+.gebiete__text{font:400 1rem/1.5 var(--sans);color:var(--grau)}
+.gebiete__liste a:hover .gebiete__name{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+
+/* Erstberatung */
+.erstberatung{padding-block:clamp(3rem,6vw,5rem);border-top:1px solid var(--linie)}
+.erstberatung__raster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:clamp(2rem,6vw,6rem)}
+.erstberatung__raster>div{max-width:40rem}
+
+/* Kontaktblock */
+.kontaktblock{background:var(--tinte-hell);padding-block:clamp(3.5rem,7vw,6rem)}
+.kontaktblock__raster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,6rem);align-items:end}
+.kontaktblock__raster>div:first-child p{margin-top:1rem;max-width:32rem}
+.kontaktblock__daten p{font:400 1rem/1.55 var(--sans);margin-top:1rem}
+.gross-tel{display:inline-block;font:500 clamp(2.4rem,5.6vw,4.4rem)/1 var(--sans);color:var(--tinte);text-decoration:none;letter-spacing:-.02em;font-variant-numeric:lining-nums;border-bottom:2px solid transparent}
+.gross-tel:hover{border-bottom-color:var(--tinte)}
+.einzug{padding-block:2.5rem;font:400 1rem/1.55 var(--sans);color:var(--grau)}
+.einzug p{max-width:var(--wrap)}
+
+/* Fuß */
+.fuss{background:var(--tinte);color:#cfdbd3;font:400 .97rem/1.6 var(--sans);padding-top:3.5rem}
+.fuss a{color:#fff}
+.fuss__raster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:2rem}
+.fuss__name{color:#fff;font:500 1.2rem/1.3 var(--sans);margin-bottom:.4rem}
+.fuss__links{list-style:none;display:grid;gap:.3rem;align-content:start}
+.fuss__notiz{margin:3rem auto 0;padding-block:1.25rem;border-top:1px solid rgba(255,255,255,.18);font-size:.88rem;color:#a8b8ad}
+
+/* Übersichtsseiten */
+.ueber{padding-block:clamp(3rem,7vw,5.5rem) clamp(2.5rem,5vw,4rem)}
+.ueber h1{font-size:clamp(2.3rem,4.4vw,3.5rem);font-weight:560;letter-spacing:-.03em;line-height:1;margin-bottom:1.5rem}
+.umfang{padding-block:clamp(2.5rem,5vw,4rem) var(--abstand);scroll-margin-top:1rem}
+.umfang__einl{max-width:44rem;margin-top:1rem}
+.umfang__raster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,4vw,3rem);margin-top:2.5rem}
+.umfang__raster>div{padding:2rem clamp(1.25rem,3vw,2.25rem)}
+.umfang__ja{background:var(--tinte);color:#fff}
+.umfang__ja h3{color:#fff}
+.umfang__nein{border:1px dashed var(--grau)}
+.umfang__nein h3{color:var(--text)}
+.umfang__raster ul{list-style:none;margin-top:1.1rem;font:400 1.05rem/1.4 var(--sans)}
+.umfang__raster li{padding:.6rem 0;border-top:1px solid rgba(120,135,126,.35)}
+.umfang__nein li{color:var(--grau)}
+.lebenslauf{padding-block:var(--abstand);background:var(--papier-2)}
+.lebenslauf__einl{max-width:40rem;margin-top:1rem}
+.lebenslauf__liste{list-style:none;counter-reset:ll;margin-top:3rem;display:grid;gap:0}
+.lebenslauf__liste>li{counter-increment:ll;display:grid;grid-template-columns:5rem minmax(0,1fr) minmax(0,15rem);gap:0 2.5rem;padding:2.25rem 0;border-top:1px solid var(--linie)}
+.lebenslauf__liste>li::before{content:counter(ll);font:500 3.4rem/1 var(--sans);color:var(--tinte);grid-row:1/span 2}
+.lebenslauf__liste h3{font-size:1.6rem;grid-column:2;margin-bottom:.6rem}
+.lebenslauf__liste p{grid-column:2;max-width:40rem}
+.lebenslauf__liste ul{grid-column:3;grid-row:1/span 2;list-style:none;display:grid;gap:.5rem;align-content:start;font:500 1rem/1.35 var(--sans)}
+.fortbildungsband{padding-block:clamp(3rem,6vw,5rem);border-top:1px solid var(--linie)}
+.fortbildungsband__raster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(2rem,6vw,6rem)}
+.fortbildungsband__raster h2{font-size:1.6rem;margin-bottom:.8rem}
+.fortbildungsband__raster p{color:var(--grau);max-width:28rem}
+.fortbildung{list-style:none;columns:3 9rem;column-gap:2rem;font:400 1rem/1.4 var(--sans)}
+.fortbildung li{break-inside:avoid;padding:.5rem 0;border-top:1px solid var(--linie)}
+
+/* Erbrecht */
+.erb-themen{padding-bottom:var(--abstand)}
+.erb-themen__raster{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem)}
+.erb-themen h2{font-size:1.6rem;margin-bottom:1.25rem}
+.tafel{display:grid;border-top:2px solid var(--tinte)}
+.tafel a{display:grid;gap:.2rem;padding:1.25rem 0;border-bottom:1px solid var(--linie);text-decoration:none}
+.tafel strong{font:500 1.75rem/1.15 var(--sans);color:var(--tinte)}
+.tafel span{font:400 1rem/1.4 var(--sans);color:var(--grau)}
+.tafel a:hover strong{color:var(--link);text-decoration:underline;text-decoration-thickness:1px}
+.erb-text{padding-bottom:var(--abstand)}
+.zweispaltig{columns:2 20rem;column-gap:3.5rem;margin-top:2rem}
+.zweispaltig p{break-inside:avoid}
+.faq{background:var(--papier-2);padding-block:var(--abstand)}
+.faq__einl{max-width:42rem;margin-top:1rem;color:var(--grau)}
+.faq__liste{margin-top:3rem}
+.frage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(1rem,5vw,5rem);padding:2.25rem 0;border-top:1px solid var(--linie)}
+.frage h3{font-size:clamp(1.3rem,2vw,1.6rem);font-weight:560;line-height:1.25}
+.frage>div{max-width:40rem}
+
+/* Familienrecht */
+.fam{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2.5rem,5vw,4.5rem) clamp(2rem,6vw,6rem);padding-bottom:var(--abstand)}
+.fam__block h2{font-size:clamp(1.45rem,2.2vw,1.8rem);margin-bottom:1rem}
+.fam__block--themen{background:var(--papier-2);padding:clamp(1.5rem,3vw,2.5rem);grid-row:span 2;align-self:start}
+.fam__block--themen .strichliste{margin-bottom:1.5rem}
+.vorschau{background:var(--tinte)}
+.vorschau__innen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:2rem;align-items:center;padding-block:2.75rem;text-decoration:none}
+.vorschau h2{color:#fff;font-size:clamp(1.5rem,2.4vw,2rem)}
+.vorschau__balken{display:grid;gap:.5rem}
+.vorschau__balken span{display:block;height:.9rem;width:var(--w);background:#a9c2b4;border-radius:1px}
+.vorschau__balken span+span{background:#4f7564}
+.vorschau .pfeil{color:#fff}
+
+/* Fachseiten */
+.fach__kopf{padding-block:clamp(2.5rem,6vw,4.5rem) clamp(2rem,4vw,3rem)}
+.pfad{font:500 .97rem/1 var(--sans);margin-bottom:1.25rem}
+.pfad a{color:var(--grau);text-decoration:none;border-bottom:1px solid var(--linie);padding-bottom:.15em}
+.pfad a:hover{color:var(--link);border-bottom-color:currentColor}
+.fach__kopf h1{font-size:clamp(2.3rem,5vw,4rem);font-weight:560;letter-spacing:-.022em;line-height:1.05;max-width:18ch;margin-bottom:1.5rem}
+.phasen{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:2.25rem;max-width:44rem;font:500 .88rem/1.25 var(--sans)}
+.phasen li{padding:.65rem .8rem;background:var(--papier-2);color:var(--grau)}
+.phasen li.ist{background:var(--tinte);color:#fff}
+.fach__raster{display:grid;grid-template-columns:minmax(0,1fr) 15.5rem;gap:clamp(2rem,5vw,5rem);padding-bottom:var(--abstand)}
+.fach__text{}
+.absatz{display:grid;grid-template-columns:9.5rem minmax(0,40rem);column-gap:2.5rem;padding-top:2.5rem;scroll-margin-top:1rem}
+.absatz>*{grid-column:2}
+.absatz .marginalie{grid-column:1;grid-row:1 / span 3;font:500 .9rem/1.3 var(--sans);color:var(--grau);text-align:right;padding-top:.1rem;margin:0}
+.absatz .marginalie p{margin:0;border-top:1px solid var(--linie);padding-top:.55rem}
+.absatz h2{font-size:clamp(1.45rem,2.2vw,1.85rem);margin-bottom:1rem}
+.absatz ul{list-style:none;margin:0 0 1em}
+.absatz ul li{position:relative;padding-left:1.4em;margin-bottom:.5em}
+.absatz ul li::before{content:"";position:absolute;left:0;top:.8em;width:.75em;height:1px;background:currentColor}
+.randhinweis{margin:3rem 0 0 12rem;padding:1.25rem 1.5rem;background:var(--tinte-hell);font:400 1rem/1.55 var(--sans);max-width:40rem}
+.weiter{margin:3.5rem 0 0 12rem;max-width:40rem}
+.weiter h2{font:600 1rem/1.3 var(--sans);color:var(--grau);margin-bottom:.75rem}
+.weiter ul{list-style:none;border-top:1px solid var(--linie)}
+.weiter a{display:block;padding:.85rem 0;border-bottom:1px solid var(--linie);text-decoration:none;font-size:1.2rem;color:var(--tinte)}
+.weiter a:hover span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;color:var(--link)}
+.seitenleiste{align-self:start;position:sticky;top:1.5rem;font-family:var(--sans);font-size:1rem}
+.seitenleiste__titel{font:500 1.35rem/1.2 var(--sans);padding-bottom:.75rem;border-bottom:2px solid var(--tinte);margin:0}
+.seitenleiste__titel a{color:var(--tinte);text-decoration:none}
+.seitenleiste ul{list-style:none}
+.seitenleiste li a{display:block;padding:.6rem 0;border-bottom:1px solid var(--linie);color:var(--text);text-decoration:none;line-height:1.3}
+.seitenleiste li a:hover{color:var(--link)}
+.seitenleiste li a[aria-current]{font-weight:650;color:var(--tinte);box-shadow:inset 3px 0 0 var(--tinte);padding-left:.75rem}
+.seitenleiste__kontakt{margin-top:1.75rem;padding:1.4rem 1.4rem 1.5rem;background:var(--tinte);color:#fff;border-top:3px solid var(--messing)}
+.seitenleiste__kontakt p{margin-bottom:.4rem;color:rgba(255,255,255,.72);font:500 .9rem/1.3 var(--sans)}
+.seitenleiste__kontakt a{font:500 1.55rem/1.2 var(--sans);color:#fff;text-decoration:none;border-bottom:1px solid var(--messing)}
+
+/* Rechenbeispiel */
+.rechnung{margin:1.75rem 0;padding:1.5rem;background:#fff;border:1px solid var(--linie)}
+.rechnung__zeile{display:grid;grid-template-columns:3.5rem minmax(0,1fr);gap:.4rem 1rem;align-items:center;margin-bottom:1rem}
+.rechnung__wer{font:600 .95rem var(--sans)}
+.rechnung__zahl{grid-column:2;font:400 .95rem var(--sans);color:var(--grau)}
+.balken{display:flex;height:1.4rem;background:var(--papier-2)}
+.balken span{display:block;width:var(--w)}
+.balken__anfang{background:var(--tinte)}
+.balken__zuwachs{background:#9fb9aa}
+.rechnung figcaption{font:400 .88rem/1.4 var(--sans);color:var(--grau)}
+.gleichung{font:500 1rem/1.5 var(--sans);padding:.8rem 1rem;background:var(--papier-2);display:inline-block}
+
+/* Zur Person */
+.person{padding-block:clamp(3rem,7vw,5.5rem) var(--abstand)}
+.person__raster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(2rem,5vw,5rem) clamp(2rem,6vw,6rem)}
+.person__kopf h1{font-size:clamp(2.4rem,4.8vw,3.7rem);font-weight:560;line-height:1.05;letter-spacing:-.03em}
+.person__beruf{font:500 1.05rem/1.4 var(--sans);color:var(--grau);margin-top:1.25rem}
+.person__text{align-self:end}
+.werdegang{grid-column:1/-1;margin:1rem 0 0;border-top:1px solid var(--tinte)}
+.werdegang div{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:2rem;padding:1.1rem 0;border-bottom:1px solid var(--linie)}
+.werdegang dt{font:500 1rem/1.5 var(--sans);color:var(--grau)}
+.werdegang dd{margin:0;font-size:1.25rem}
+.haltung{background:var(--tinte);color:#e3ebe5;padding-block:var(--abstand)}
+.haltung h2{color:#fff}
+.haltung__raster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(2rem,6vw,6rem)}
+.haltung__text p{font-size:clamp(1.25rem,1.9vw,1.5rem);line-height:1.5;max-width:36rem}
+.chronik{padding-block:var(--abstand)}
+.chronik__scroll{overflow-x:auto;margin-top:2rem}
+.chronik__tabelle{width:100%;min-width:34rem;border-collapse:collapse;font:400 1rem/1.5 var(--sans)}
+.chronik__tabelle th,.chronik__tabelle td{text-align:left;vertical-align:top;padding:.8rem 1rem .8rem 0;border-bottom:1px solid var(--linie)}
+.chronik__tabelle thead th{font-weight:600;border-bottom:2px solid var(--tinte);color:var(--tinte)}
+.chronik__tabelle tbody th{font:500 1.4rem/1.2 var(--sans);color:var(--tinte);width:6rem}
+.standort{padding-bottom:var(--abstand)}
+.standort__raster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:start}
+.standort h2{margin-bottom:1.25rem}
+.standort .strichliste{margin-bottom:1.5rem}
+
+/* Weitere Rechtsgebiete */
+.weitere{padding-bottom:var(--abstand);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(2rem,6vw,6rem)}
+.weitere__eintrag{padding:2rem 0;border-top:1px solid var(--tinte);scroll-margin-top:1rem}
+.weitere__eintrag h2{font-weight:560;margin-bottom:.75rem}
+.weitere__hinweis{grid-column:1/-1;margin-top:2.5rem;padding:1.5rem;background:var(--tinte-hell);font:400 1.05rem/1.55 var(--sans);max-width:46rem}
+
+/* Kontakt */
+.kontakt-seite{padding-block:clamp(3rem,7vw,5.5rem) var(--abstand)}
+.kontakt-seite__raster{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,6rem)}
+.kontakt-seite h1{font-size:clamp(2.2rem,4vw,3.2rem);font-weight:560;letter-spacing:-.025em;line-height:1.02;margin-bottom:1.5rem}
+.kontakt-seite .gross-tel{margin-top:2rem}
+.fakten--breit{margin-top:2.5rem;font-size:1.05rem}
+.fakten--breit div{grid-template-columns:8.5rem 1fr}
+.anfahrt__titel{font-size:1.6rem;margin:2.5rem 0 1rem}
+
+/* Rechtstexte */
+.recht{padding-block:clamp(3rem,7vw,5rem) var(--abstand);max-width:calc(46rem + 2*var(--rand));margin-inline:auto}
+.recht h1{font-size:clamp(2.1rem,4vw,3rem);font-weight:560;letter-spacing:-.02em;margin-bottom:2rem}
+.recht h2{font-size:1.35rem;margin:2.25rem 0 .75rem}
+
+/* Responsiv */
+@media (max-width:1000px){
+  .fach__raster{grid-template-columns:1fr}
+  .seitenleiste{position:static;order:-1;display:none}
+  .lebenslauf__liste>li{grid-template-columns:3.5rem minmax(0,1fr)}
+  .lebenslauf__liste ul{grid-column:2;grid-row:auto;margin-top:1rem}
+  .lebenslauf__liste>li::before{font-size:2.6rem}
+}
+@media (max-width:860px){
+  .grundsaetze__raster,.miet__kopf,.erstberatung__raster,.kontaktblock__raster,
+  .fortbildungsband__raster,.erb-themen__raster,.frage,.person__raster,.haltung__raster,.standort__raster,
+  .kontakt-seite__raster,.umfang__raster,.fam,.weitere,.vorschau__innen,.gebiete__liste a,.werdegang div{grid-template-columns:1fr}
+  .werdegang div{gap:.2rem}
+  .gebiete__liste a{gap:.35rem}
+  .miet__phasen{grid-template-columns:1fr;gap:2.25rem}
+  .miet__phasen>li{padding:2.2rem 0 0}
+  .fuss__raster{grid-template-columns:1fr 1fr}
+  .fam__block--themen{grid-row:auto}
+  .absatz{grid-template-columns:1fr}
+  .absatz .marginalie{grid-row:auto;text-align:left;display:flex;align-items:baseline;gap:.6rem;margin-bottom:.35rem}
+  .absatz .marginalie p{border:0;padding:0}
+  .absatz>*{grid-column:1}
+  .randhinweis,.weiter{margin-left:0}
+  .frage{gap:.75rem}
+  .phasen{font-size:.8rem}
+  .phasen li{padding:.55rem .5rem}
+}
+@media (max-width:520px){
+  body{font-size:1.2rem}
+  .fuss__raster{grid-template-columns:1fr}
+  .fakten div{grid-template-columns:6.5rem 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+@media print{
+  .kopf__tel,.nav,.seitenleiste,.kontaktblock,.fuss__notiz{display:none}
+  body{background:#fff}
+}
+
+/* Themenregister im Fuß */
+.register{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem;padding-bottom:3rem;margin-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.18)}
+.register__titel{font:500 1.3rem/1.2 var(--sans);margin-bottom:.75rem}
+.register__titel a{color:#fff;text-decoration:none}
+.register ul{list-style:none;display:grid;gap:.35rem}
+.register li a{color:#cfdbd3;text-decoration:none}
+.register a:hover{color:#fff;text-decoration:underline}
+@media (max-width:860px){.register{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.register{grid-template-columns:1fr}}
+
+/* Lesezeichen am aktiven Menüpunkt */
+@media (min-width:1101px){
+  .nav__liste a[aria-current]{position:relative}
+  .nav__liste a[aria-current]::before{content:"";position:absolute;left:50%;top:-1.75rem;width:.7rem;height:1.45rem;margin-left:-.35rem;background:var(--messing);clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%)}
+}
+/* Fotos: Aubergine-Duoton */
+/* Postkarte */
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Startseite: Einstieg */
+.knopf{display:inline-flex;align-items:center;gap:.6rem;font:600 .95rem/1 var(--sans);text-decoration:none;color:#fff;background:var(--tinte);padding:.82rem 1.2rem;border:1.5px solid var(--tinte);border-radius:6px;transition:background .2s,color .2s}
+.knopf:hover{background:var(--link);border-color:var(--link)}
+.knopf--linie{background:transparent;color:var(--tinte)}
+.knopf--linie:hover{background:var(--tinte);color:#fff;border-color:var(--tinte)}
+/* Startseite: Rechtsgebiete-Band */
+/* Zur Person: Bild */
+@media (max-width:1000px){
+}
+@media (max-width:620px){
+  .knopf{flex:1 1 auto;justify-content:center}
+}
+@media (max-width:860px){.werdegang{grid-column:1;grid-row:auto}}
+@media (max-width:1000px){
+}
+
+/* Dunkle Kopfbänder: Fachseiten und Übersichten */
+.fach__kopf,.ueber{position:relative;background:var(--tinte);color:#fff;box-shadow:0 0 0 100vmax var(--tinte);clip-path:inset(0 -100vmax);margin-bottom:clamp(2.5rem,5vw,4rem)}
+.fach__kopf{padding-block:clamp(2.75rem,6vw,5rem) clamp(2.5rem,5vw,4rem)}
+.fach__kopf h1,.ueber h1{color:#fff}
+.fach__kopf h1{font-size:clamp(2rem,3.8vw,3.1rem);max-width:17ch}
+.fach__kopf .lead,.ueber .lead{color:rgba(255,255,255,.8)}
+.fach__kopf .pfad a{color:var(--messing);border-bottom-color:rgba(196,154,69,.45)}
+.fach__kopf .pfad a:hover{color:#fff}
+.fach__kopf::after,.ueber::after{content:"";position:absolute;left:var(--rand);bottom:0;width:5.5rem;height:3px;background:var(--messing)}
+.kopf-aktion{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.75rem;margin-top:2rem}
+.kopf-aktion p{font:500 .85rem/1.35 var(--sans);color:rgba(255,255,255,.65)}
+.kopf-aktion p a{font:500 1.45rem/1.2 var(--sans);color:#fff;text-decoration:none}
+.kopf-aktion p a:hover{color:var(--messing)}
+.knopf--hell{background:var(--messing);border-color:var(--messing);color:var(--tinte)}
+.knopf--hell:hover{background:#fff;border-color:#fff;color:var(--tinte)}
+.phasen{gap:0;margin-top:2.5rem}
+.phasen li{background:rgba(255,255,255,.08);color:rgba(255,255,255,.62);padding:.8rem .9rem .8rem 1.6rem;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%);margin-right:-10px}
+.phasen li:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);padding-left:.9rem}
+.phasen li.ist{background:var(--messing);color:var(--tinte);font-weight:650}
+.ueber{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:2.5rem clamp(2.5rem,6vw,6rem);align-items:end;padding-block:clamp(3rem,7vw,6rem) clamp(2.75rem,5vw,4.5rem)}
+.ueber__themen p{font:600 .9rem/1 var(--sans);color:var(--messing);margin-bottom:.6rem}
+.ueber__themen ul{list-style:none;border-top:1px solid rgba(255,255,255,.25)}
+.ueber__themen a{display:block;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;font:500 1.3rem/1.2 var(--sans);transition:padding .25s,color .25s}
+.ueber__themen a:hover{color:var(--messing);padding-left:.5rem}
+@media (max-width:860px){.ueber{grid-template-columns:1fr}.phasen li{padding-left:1.3rem;font-size:.78rem}}
+.fach__kopf{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:2.5rem clamp(2.5rem,6vw,6rem);align-items:end}
+.ueber__themen ol{list-style:none;border-top:1px solid rgba(255,255,255,.25)}
+.fach__inhalt a{display:flex;gap:.9rem;font-size:1.1rem;line-height:1.3}
+@media (max-width:1000px){.fach__kopf{grid-template-columns:1fr}.fach__inhalt{display:none}}
+@media (max-width:860px){.ueber .ueber__themen{display:none}}
+
+/* Startseite Version 4: Leitsatz, Rathausband, überlappender Brief */
+
+/* Startseite: Auftakt in Tannengrün mit Sprechstunde */
+.auftakt{background:var(--tinte);color:#fff;padding-block:clamp(3.25rem,7vw,6rem)}
+.auftakt__raster{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,6rem);align-items:start}
+.auftakt__ort{font:500 .95rem/1.4 var(--sans);color:var(--messing);margin-bottom:1.3rem}
+.auftakt h1{color:#fff;font-size:clamp(2.1rem,4vw,3.3rem);font-weight:560;line-height:1.1;letter-spacing:-.025em;max-width:19ch}
+.auftakt__lead{font-size:clamp(1.08rem,1.4vw,1.22rem);line-height:1.65;color:rgba(255,255,255,.82);max-width:36rem;margin-top:1.6rem}
+.auftakt__gebiete{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}
+.auftakt__gebiete a{font:500 .95rem/1 var(--sans);color:#fff;text-decoration:none;padding:.65rem .95rem;border:1px solid rgba(255,255,255,.3);border-radius:2rem;transition:background .2s,border-color .2s}
+.auftakt__gebiete a:hover{background:rgba(255,255,255,.1);border-color:var(--messing)}
+.sprechstunde{background:var(--papier);color:var(--text);padding:clamp(1.5rem,2.6vw,2.1rem);border-top:4px solid var(--messing)}
+.sprechstunde h2{font-size:1rem;font-weight:600;color:var(--grau);letter-spacing:0}
+.sprechstunde__tel{display:block;margin-top:.5rem;font:600 clamp(1.6rem,2.4vw,2rem)/1.15 var(--sans);letter-spacing:-.02em;color:var(--tinte);text-decoration:none}
+.sprechstunde__tel:hover{color:var(--tinte-2);text-decoration:underline;text-decoration-color:var(--messing)}
+.sprechstunde__zeit{font-size:.95rem;color:var(--grau);margin-top:.35rem}
+.sprechstunde dl{margin:1.4rem 0 0;display:grid;gap:.9rem}
+.sprechstunde dt{font:600 .8rem/1.3 var(--sans);color:var(--grau)}
+.sprechstunde dd{margin:.15rem 0 0;font-size:1rem;line-height:1.5}
+.sprechstunde__weg{display:inline-block;margin-top:1.4rem;font:600 .95rem/1.3 var(--sans);color:var(--tinte)}
+.sprechstunde--klein{align-self:start}
+.js .auftakt__text,.js .sprechstunde{animation:auf .8s cubic-bezier(.2,.7,.2,1) both}
+.js .sprechstunde{animation-delay:.15s}
+.anfahrt__karte{margin-top:1.5rem}
+@media (max-width:900px){.auftakt__raster{grid-template-columns:1fr}.sprechstunde{max-width:30rem}}
+</style>
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body class="">
@@ -48,13 +476,6 @@
       <p>Berufsbezeichnung: Rechtsanwalt</p>
       <p>Zuständige Kammer: Rechtsanwaltskammer München, Tal 33, 80331 München, <a href="https://www.rak-muenchen.de/" rel="noopener">rak-muenchen.de</a></p>
       <p>Maßgebliche berufsrechtliche Regelungen: Bundesrechtsanwaltsordnung (BRAO), Berufsordnung für Rechtsanwälte (BORA), Rechtsanwaltsvergütungsgesetz (RVG). Diese und weitere Regelungen sind bei der Bundesrechtsanwaltskammer unter <a href="https://www.brak.de/" rel="noopener">brak.de</a> im Bereich Berufsrecht abrufbar.</p>
-      <h2>Bildnachweise</h2>
-      <p>Die Fotos zeigen Pasing, nicht die Kanzlei. Sie stammen von Wikimedia Commons und wurden zugeschnitten.</p>
-      <ul class="strichliste">
-        <li>Pasinger Rathaus, Westgiebel: Stefano Giurati, <a href="https://commons.wikimedia.org/wiki/File:Pasing,_Rathaus,_Westseite,_2.jpeg" rel="noopener">Wikimedia Commons</a>, CC0 (gemeinfrei)</li>
-        <li>Pasinger Rathaus, Fassade: GFreihalter, <a href="https://commons.wikimedia.org/wiki/File:M%C3%BCnchen-Pasing_Rathaus_883.jpg" rel="noopener">Wikimedia Commons</a>, Lizenz <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" rel="license noopener">CC BY-SA 3.0</a></li>
-        <li>Die Würm in Pasing: High Contrast, <a href="https://commons.wikimedia.org/wiki/File:W%C3%BCrm_in_M%C3%BCnchen-Pasing.JPG" rel="noopener">Wikimedia Commons</a>, Lizenz <a href="https://creativecommons.org/licenses/by/3.0/de/deed.de" rel="license noopener">CC BY 3.0 DE</a>, farblich getönt</li>
-      </ul>
       <h2>Haftung für Links</h2>
       <p>Für die Inhalte verlinkter externer Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
     </article>
@@ -80,6 +501,26 @@
     </div>
     <p class="wrap fuss__notiz">Diese Website setzt keine Cookies und lädt keine Inhalte fremder Anbieter.</p>
   </footer>
-  <script src="assets/js/site.js?v=4" defer></script>
+  <script>// Menü für schmale Bildschirme. Ohne JavaScript ist die Navigation immer sichtbar.
+(function () {
+  var nav = document.querySelector(".nav");
+  var knopf = document.querySelector(".menu-knopf");
+  if (!nav || !knopf) return;
+  function setze(offen) {
+    nav.classList.toggle("nav--offen", offen);
+    knopf.setAttribute("aria-expanded", offen ? "true" : "false");
+    knopf.textContent = offen ? "Schließen" : "Menü";
+  }
+  knopf.addEventListener("click", function () {
+    setze(knopf.getAttribute("aria-expanded") !== "true");
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && knopf.getAttribute("aria-expanded") === "true") {
+      setze(false);
+      knopf.focus();
+    }
+  });
+})();
+</script>
 </body>
 </html>
