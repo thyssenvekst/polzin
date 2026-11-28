@@ -5,7 +5,7 @@ Seiten werden erzeugt mit `python3 -I _werkzeuge/build.py`. Texte der Fachseiten
 
 ## Gestaltung (Version 6, 28.11.2026)
 - Referenzen gesichtet: HPW, Świecki, Pitblado, Octavus (Brodies blockiert automatische Aufrufe). Übernommen wurden Prinzipien, keine Layouts: Farbflächen, große abgerundete Fotos, überlagerte Karten, Pillen-Navigation.
-- Farben: Pasinger Gelb #F2C14E, Graphit #23262D, Himmelblau #D7E5F1, helles Gelb #FBEDC4 auf #F7F7F4.
+- Farben (nach Rückmeldung von Gelb/Graphit umgestellt): Salbei #C5D6C0, Sand #EFE6D6, Grau-Blau #DBE4EA, tiefes Grün #1F2E2A auf #F7F7F4.
 - Schrift: Schibsted Grotesk, Überschriften sehr kräftig (760) und eng gesetzt; Rückfall auf Systemschriften ohne Serife.
 - Formen: eingerückte Flächen mit großen Rundungen, schwebende Navigation als weiße Pille (aktiver Punkt gelb), Telefon als Graphit-Pille, Themen als Pillen, Würm-Foto in organischer Form.
 - Fotos (Pasing, Wikimedia Commons, Nachweise am Bild und im Impressum): Marienplatz (Startseite, Familienrecht), Würm (Grundsätze, Erbrecht), Rathausfassade (Mietrecht), Postkarte 1910 (Zur Person). Kein Bild zeigt die Kanzlei oder Herrn Polzin.
